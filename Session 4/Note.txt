@@ -1,0 +1,19 @@
+materi:
+1. Sequence Alignment Using Biopython
+2. Global and local Alignment
+3. Similarity Analysis
+4. Hamming Distance, Levenshtein Distance, and Dot Plot
+
+=================================================================
+
+Alignment merupakan proses untuk menyelaraskan satu atau lebih dua untai DNA agar memiliki panjang yang selaras
+
+score -> nilai kecocokan dalam satu alignment
+
+start dan end -> titik mulai dan titik berakhir sequence yang akan tersusun
+
+* -> splat operator -> agar kita bisa mengunpack Alignment tuple 
+
+Hamming & Levenshtein -> biasanya digunakan untuk mencari skor perbedaan nukleutida dari dua buah sequence
+
+Dot plot -> digunakan untuk grafik persamaan dua buah sequence
